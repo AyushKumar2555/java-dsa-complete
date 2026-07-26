@@ -1,0 +1,31 @@
+Stack
+=====
+A Stack is a linear data structure that follows the LIFO (Last In First Out) principle.
+The element inserted last will be removed first.
+
+Real-life Examples
+=================
+Real Life Example		Explanation
+----------------		-----------
+Plate stand			Last plate placed on top is removed first
+Undo operation in editors	Last action undone first
+Browser history			Back button shows last visited page first
+
+Operations on Stack
+===================
+Operation		Description
+
+push(x)			Insert an element x on top of the stack
+pop()			Remove and return the top element
+peek() / top()		Return the top element without removing it
+isEmpty()		Check if stack is empty
+isFull()		Check if stack is full (only for array implementation)
+size()			Returns number of elements
+
+Applications of Stack
+=====================
+1. Expression evaluation & Expression conversion (Infix -> Postfix)
+2. Balanced parenthesis problem
+3. Function Call stack
+4. Backtracking
+5. DFS traversal

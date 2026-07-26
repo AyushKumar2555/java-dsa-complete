@@ -1,0 +1,24 @@
+Data Structures
+===============
+1. Array: An array is a collection of similar data elements stored in contiguous memory locations and accessed using an index.
+2. LinkedList
+3. Stack
+4. Queue
+5. Tree
+6. Graph
+7. Map
+
+
+Algorighm
+==========
+1. Time and Space complexity
+2. Searching algorithm
+3. Sorting algorithm
+4. Recursive approach
+5. Divide and conquir approach
+6. Greedy approach
+7. Buite force approach
+8. Backtracking
+9. DP
+10. Sliding window
+etc

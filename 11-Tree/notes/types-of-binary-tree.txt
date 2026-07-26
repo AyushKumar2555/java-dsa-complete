@@ -1,0 +1,96 @@
+Types of Binary Trees
+=====================
+1. Full Binary Tree
+Each node has 0 or 2 children.
+
+      A
+     / \
+    B   C
+       / \
+      D   E 
+2. Perfect Binary Tree
+All internal nodes have two children and all leaves are at the same level.
+
+        A
+       / \
+      B   C
+     / \ / \
+    D  E F  G
+
+3. Complete Binary Tree
+A Complete Binary Tree is a binary tree in which:
+->All levels are completely filled, except possibly the last level
+->The last level is filled from left to right
+
+Example Diagram
+        1
+       / \
+      2   3
+     / \  /
+    4  5 6
+
+
+✔ This is a Complete Binary Tree
+❌ Node 6 is placed left first, not skipping positions
+Not a Complete Binary Tree
+        1
+       / \
+      2   3
+       \
+        5
+❌ Left child missing but right child exists
+
+4. Skewed Binary Tree
+A Skewed Binary Tree is a tree where each node has only one child except leaf.
+
+->Left Skewed
+->Right Skewed
+
+(a) Left Skewed Binary Tree
+      10
+     /
+    9
+   /
+  8
+ /
+7
+
+(b) Right Skewed Binary Tree
+10
+  \
+   11
+     \
+      12
+        \
+         13
+
+
+6. Binary Search Tree (BST)
+Left subtree < Root
+Right subtree > Root
+
+        50
+       /  \
+     30    70
+    / \    / \
+  20  40  60  80
+
+
+6. Balanced Binary Search Tree
+Height difference between left and right subtrees is <= 1
+Examples: AVL Tree, Red-Black Tree
+->A Balanced Binary Tree is a tree where:
+Difference between heights of left and right subtrees of every node <= 1
+
+Example Diagram
+        30
+       /  \
+     20    40
+    / \    / \
+  10 25  35  50
+
+
+✔ Balanced
+✔ Height is minimum
+✔ Efficient operations
+

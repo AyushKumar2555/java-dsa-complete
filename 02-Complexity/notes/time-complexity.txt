@@ -1,0 +1,18 @@
+What is Time Complexity?
+=========================
+Time complexity measures how the running time of an algorithm grows as the input size (n) increases.
+
+[Amount of time an algorithm takes to run as a function of input size (n).]
+
+It does not measure actual seconds — it measures growth rate.
+We use Big-O notation to describe it.
+
+Why Time Complexity Is Needed ?
+===============================
+Problem:
+Different algorithms can solve the same problem, but not equally fast.
+We need a way to:
+. Compare algorithms
+. Predict performance before running the code
+. Make sure the program works for large inputs
+That’s why time complexity exists.

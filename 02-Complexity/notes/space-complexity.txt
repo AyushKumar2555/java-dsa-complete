@@ -1,0 +1,9 @@
+Space complexity
+================
+Space Complexity measures how the memory (space) usage of an algorithm grows as the input size (n) increases.
+
+What does Space Complexity include?
+1. Input space – memory needed to store input data
+2. Auxiliary space – extra memory used by the algorithm (variables, arrays, recursion stack, etc.)
+
+Usually, we focus on auxiliary space complexity.

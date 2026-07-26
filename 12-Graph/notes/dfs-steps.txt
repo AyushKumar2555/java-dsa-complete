@@ -1,0 +1,29 @@
+1)Create a stack
+2)Create a visited set
+3)Push start in stack
+4)if stack is not empty
+  a)Pop vertex from stack
+  b)If set not contains visited:
+  c)Add verted into visited
+  d)Find all neighbors of vertex
+  e)Sort them in reverse order
+  f)Push them into stack and not visited
+  e)Go to step 4
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,39 @@
+for (int i = 1; i <= n; i *= 2) 
+{
+    for (int j = 0; j < i; j++) 
+    {
+        System.out.println(j);
+    }
+}
+
+Outer loop behaviour
+====================
+for (int i = 1; i <= n; i *= 2)
+i starts at 1
+Each time, i doubles:
+1,2,4,8,16,…,n
+Number of times this loop runs: log2​n
+
+Inner loop behavior
+for (int j = 0; j < i; j++)
+For a given value of i, the inner loop runs i times.
+
+Values of i and inner loop work:
+
+i value		Inner loop runs
+1		1
+2		2
+4		4
+8		8
+…		…
+n		n
+
+So total work is:
+1+2+4+8+⋯+n
+
+Sum of powers of 2
+This is a geometric series:
+1+2+4+⋯+n=2n−1
+We can say n
+Time complexit = O(n)
+

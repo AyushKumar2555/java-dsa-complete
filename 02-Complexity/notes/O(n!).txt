@@ -1,0 +1,46 @@
+Factorial Time Complexity — O(n!)
+=================================
+
+Why O(n!) happens
+==================
+Suppose you have n elements.
+
+Number of ways to arrange them = n × (n-1) × (n-2) × … × 1 = n!
+If your algorithm checks each permutation, the number of steps = O(n!).
+
+public static void permute(int[] arr, int l, int r) 
+{
+ if (l == r) 
+ {
+  // Base case: print the permutation
+  for (int i : arr) 
+     System.out.print(i + " ");
+  System.out.println();
+ } 
+ else 
+ {
+  for (int i = l; i <= r; i++) 
+  {
+   // Swap element at l with element at i
+   swap(arr, l, i);
+   // Recurse for the next position
+   permute(arr, l + 1, r);
+   // Backtrack (swap back)
+   swap(arr, l, i);
+  }
+ }
+}
+// Helper function to swap elements
+public static void swap(int[] arr, int i, int j) 
+{
+  int temp = arr[i];
+  arr[i] = arr[j];
+  arr[j] = temp;
+}
+
+Counting operations
+For n = 3 -> permutations = 3! = 6
+
+For n = 4 -> permutations = 4! = 24
+
+For n = 5 -> permutations = 5! = 120

@@ -1,0 +1,19 @@
+for(int i = 0; i < n; i++)
+{
+  for(int j = i; j < n; j++)
+  {
+	sop();
+  } 
+}
+
+i = 0  n time
+i = 1  n-1 time
+i = 2  n-2 time
+...............
+i = n  1 time
+
+Total = n + (n-1)+(n-2)+...+1
+Total = n * (n + 1)/2
+Total = n^2/2 + n/2
+Total = n^2 
+

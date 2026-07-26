@@ -1,0 +1,9 @@
+What is Quick Sort?
+===================
+Quick Sort is a divide-and-conquer sorting algorithm. It works by:
+
+1. Picking a pivot element
+2. Partitioning the array so that:
+  . Elements less than pivot go left
+  . Elements greater than pivot go right
+3. Recursively applying the same steps to subarrays

@@ -1,0 +1,60 @@
+Linearithmic Time Complexity — O(n log n)
+=========================================
+Combination of linear and logarithmic
+
+Merge sort
+=========
+Step 1: What does O(n log n) mean?
+n -> usually represents the number of elements.
+
+log n -> represents dividing the problem in half repeatedly, like in binary search.
+
+So O(n log n) roughly means:
+
+For every level of “division,” you do n work, and the number of levels is proportional to log n.
+
+Step 2:How it appears in sorting (Merge Sort example)
+
+Take Merge Sort:
+->Divide: Split the array into two halves → keep splitting until each part has 1 element.
+->The number of times you can split in half until 1 element is left = log₂ n.
+So the recursion tree has log n levels.
+->Conquer / Merge: At each level, you merge all elements back together.
+Merging two halves takes O(n) time because you must look at every element once.
+
+Step 3: Total work
+->Work per level = n (merging all elements)
+->Number of levels = log n (splitting the array)
+
+Total time=n×log n
+So time complexity = O(n log n)
+
+Visualizing with a small array
+===============================
+Array: [5, 3, 8, 4]
+
+Merge Sort process:
+
+Step 1: Split
+[5, 3, 8, 4] -> [5, 3] , [8, 4]
+[5, 3] -> [5], [3]
+[8, 4] -> [8], [4]
+
+Step 2: Merge
+[5], [3] -> [3, 5]  (2 comparisons)
+[8], [4] -> [4, 8]  (1 comparison)
+[3, 5], [4, 8] -> [3, 4, 5, 8] (4 comparisons)
+
+
+Total comparisons ≈ 7
+
+n log n = 4 × log₂4 = 4 × 2 = 8 => matches roughly.
+
+Intuition
+=============
+Think of O(n log n) as:
+
+log n levels -> like repeatedly cutting your problem in half (divide).
+n work per level -> like touching every element once to combine results.
+
+So more efficient than O(n²), but not as fast as O(n) (linear search or counting sort for small ranges).

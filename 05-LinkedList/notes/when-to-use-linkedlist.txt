@@ -1,0 +1,29 @@
+When to Use Linked List?
+
+✔ When size changes frequently
+✔ When many insertions/deletions are required
+✔ When memory usage needs to be dynamic
+
+1. Train Compartments
+-> Each compartment is like a node.
+-> Every compartment is connected to the next one.
+-> If one compartment is removed or added, others are not affected.
+-> You must pass through previous compartments to reach a specific one (sequential access).
+👉 Just like a Singly Linked List.
+
+🎵 2. Music Playlist
+-> Each song connects to the next song.
+-> You can add or remove songs easily.
+-> To reach a particular song, you move one by one.
+👉 Works like a Linked List.
+
+🌐 3. Browser Back & Forward
+-> Each webpage connects to the previous and next page.
+-> You can move backward and forward.
+👉 Similar to a Doubly Linked List.
+
+👥 4. Queue of People
+-> Each person stands behind another.
+-> You cannot jump directly to the 5th person.
+-> People can join or leave without shifting everyone physically.
+👉 Similar structure to a Linked List.

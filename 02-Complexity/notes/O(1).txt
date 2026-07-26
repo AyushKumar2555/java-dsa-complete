@@ -1,0 +1,15 @@
+Constant Time Complexity – O(1)
+===============================
+An algorithm is said to have constant time complexity O(1) if the execution time does NOT depend on the input size (n).
+No matter how big the input is, the time taken remains constant.
+
+
+int[] arr = {10, 20, 30, 40, 50};
+System.out.println(arr[2]);   // Output: 30
+Why O(1)?
+Accessing arr[2] always takes the same time, whether the array has:
+->5 elements
+->5000 elements
+->5000,000 elements
+
+=> Time Complexity = O(1)

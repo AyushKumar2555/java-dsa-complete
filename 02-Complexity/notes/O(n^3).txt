@@ -1,0 +1,39 @@
+Cubic Time Complexity — O(n³)
+============================
+
+General scenario
+================
+Suppose you have an array of size n and you do this:
+
+for i in range(n):
+    for j in range(n):
+        for k in range(n):
+            # constant-time operation
+
+
+1. Outer loop -> n iterations
+2. Middle loop -> n iterations for each outer iteration -> n × n
+3. Inner loop -> n iterations for each middle iteration -> n × n × n = n³
+
+=> So total operations ≈ n³ → O(n³)
+
+Example problem
+==============
+Problem: Count the number of triplets in an array that sum to zero.
+
+arr = [1, -1, 2, -2, 0]
+
+count = 0
+for i in range(len(arr))
+{
+    for j in range(len(arr))
+    {
+        for k in range(len(arr))
+        {
+            if (arr[i] + arr[j] + arr[k] == 0)
+                count += 1
+        }
+    }
+}
+Here, 3 nested loops -> time complexity = O(n³)
+For n = 5, total iterations = 5 × 5 × 5 = 125 operations.

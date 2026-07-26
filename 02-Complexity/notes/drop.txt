@@ -1,0 +1,22 @@
+In time complexity analysis(Bing-O nation), we drop terms that don't significantly affect growth for large input size
+
+1. Drop constatns
+If an algortihm takes:
+T(n) = 5n --> becomes O(n)
+T(n) = 1000 -> becomes O(1)
+
+2. Drop lower-order terms
+T(n) = n^2 + n + 10 -> becomes O(n^2)
+T(n) = n^3 + 3n^2 + n -> becomes O(n^3)
+Only the highest-growing term matetrs for large n
+
+Quick rule to remember:
+Keep only the highest growing term and remove everything else
+
+Practice
+1. T(n) = 7n + 3
+2. T(n) = 4n^2 + 10n + 100
+3. T(n) = n^3 + 2n^2 + 100n
+4. T(n) = 6n log n + 20n
+5. T(n) = 9
+6. T(n) = n^2 + 5n^3 + 20n

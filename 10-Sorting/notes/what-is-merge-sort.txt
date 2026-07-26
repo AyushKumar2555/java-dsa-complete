@@ -1,0 +1,16 @@
+Merge Sort (Divide & Conquer)
+What is Merge Sort?
+===================
+Merge Sort is a Divide and Conquer algorithm that:
+
+1. Divides the array into smaller subarrays
+2. Sorts those subarrays recursively
+3. Merges them back into a sorted array
+
+Key Idea
+==========
+Instead of sorting the whole array at once:
+
+1. Break it into halves repeatedly
+2. Sort each half
+3. Merge sorted halves

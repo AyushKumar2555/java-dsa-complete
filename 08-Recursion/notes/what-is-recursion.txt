@@ -1,0 +1,14 @@
+What is recursion?
+=================
+It is a prcoess in which a function calls/invokes itself
+Best exapmle is finding factorial of a given number
+
+n! = n * (n - 1)!
+
+public int fact(int num)
+{
+  if(n == 1)
+    return 1;
+  return n * fact(n - 1);	
+}
+int res = fact(5);

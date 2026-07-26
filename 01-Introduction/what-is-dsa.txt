@@ -1,0 +1,36 @@
+Question:
+-> How does Google search return results in milliseconds?
+-> How does Instagram show feed so fast?
+-> Why is one program fast and another slow?
+
+Answer:
+The answer is DSA — Data Structures and Algorithms.
+
+What is DSA?
+============
+DSA = Data Structures + Algorithms
+1. Data Structure -> How data is stored
+2. Algorithm -> How data is processed
+So:
+DSA teaches us how to store data and solve problems efficiently.
+
+Why Do We Need DSA?
+=====================
+Without DSA:
+-> Programs become slow
+-> Memory is wasted
+-> System crashes under large input
+
+With DSA:
+-> Fast execution
+-> Optimized memory
+-> Scalable systems
+
+Real-Life Analogy
+=================
+Example: Library
+=> Books arranged randomly -> Hard to find
+=> Books arranged by subject -> Easy to find
+
+Arrangement = Data Structure
+Searching method = Algorithm

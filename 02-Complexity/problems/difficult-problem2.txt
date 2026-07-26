@@ -1,0 +1,29 @@
+for(int i=1;i<n;i=i*2)
+{
+  for(int j=0;j<i;j++)
+  {
+	print(i+"  "+j);
+  } 
+}
+
+
+
+i doubles each time
+1+2+4+8+16+....+n
+No of iterations = logn
+
+For each value of i inner loop runs i times
+n = 8
+
+i value		inner loop runs
+1		1 time
+2		2 times
+4		4 times
+8		8 times
+
+Total operations by inner loop
+1+2+4+8+...+n
+=2n - 1
+O(n) 
+
+

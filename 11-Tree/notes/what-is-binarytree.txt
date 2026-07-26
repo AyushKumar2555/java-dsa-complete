@@ -1,0 +1,21 @@
+Binary Tree Data Structure
+==========================
+A Binary Tree is a hierarchical data structure in which each node has at most two children, called the left child and right child.
+
+Basic Terminology
+=================
+1. Node: Each element in the tree
+2. Root: Topmost node
+3. Parent / Child: Relationship between nodes
+4. Leaf (External Node): Node with no children
+5. Internal Node: Node with at least one child
+6. Height: Maximum depth of the tree
+7. Level: Distance from root (root is level 0)
+
+Structure of a Binary Tree
+==========================
+        A
+       / \
+      B   C
+     / \   \
+    D   E   F

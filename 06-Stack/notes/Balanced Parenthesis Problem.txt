@@ -1,0 +1,45 @@
+Balanced-parenthesis check
+==========================
+String: {[()]} — we'll scan left -> right. Rule: push every opening bracket; when you see a closing bracket, check the stack top — if it’s the matching opening bracket, pop it; otherwise the string is invalid. At the end, if the stack is empty -> valid.
+
+Step-by-step (showing the character, action, and stack contents with top on the right):
+
+1. Read { — opening -> push {
+Stack: {
+
+2. Read [ — opening -> push [
+Stack: { [
+
+Read ( — opening -> push (
+Stack: { [ (
+
+Read ) — closing -> check top: top is ( which matches ) -> pop (
+Stack after pop: { [
+
+Read ] — closing -> check top: top is [ which matches ] -> pop [
+Stack after pop: {
+
+Read } — closing -> check top: top is { which matches } -> pop {
+Stack after pop: (empty)
+
+End of string: stack is empty -> All brackets matched correctly -> The string {[()]} is VALID.
+
+If at any closing step the top didn't match (or stack was empty), or if leftover items remained at the end, the string would be invalid.
+
+
+Example String:
+===============
+{[(])}
+
+Step-by-step using Stack:
+========================
+Character	Action		Stack
+---------	------		-----
+{	Opening -> push		{
+[	Opening -> push		{ [
+(	Opening -> push		{ [ (
+]	Closing -> check top -> top is (, but expected [-> Mismatch INVALID
+
+Explanation:
+We encountered a closing ], but the top of the stack was (.
+They are not matching pairs, so syntax is invalid right here.

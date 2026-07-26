@@ -1,0 +1,33 @@
+Types of Linked List
+====================
+1. Singly Linked List – Node points to next node
+2. Doubly Linked List – Node points to next & previous
+3. Circular Linked List – Last node connects back to head
+
+r1   r2 r3  r4   r5  
+10, 40, 6, 100, 50
+
+Singly linked list example
+=========================
+head = r1
+[data=10|next=r2] --> [data=40|next=r3]--> [data=6|next=r4]--> [data=100|next=r5]--> [data=50|next=null]
+
+Doubly linked list example
+=========================
+head = r1, tail = r5
+[previous=null | data=10 | next=r2] <--> [previous=r1 | data=40 | next=r3] <--> 
+[previous=r2 | data=6 | next=r4] <--> [previous=r3 | data=100 | next=r5] <--> 
+[previous=r4 | data=50 | next=null]
+
+Circular Singly linked list example
+====================================
+head = r1
+[data=10|next=r2] --> [data=40|next=r3]--> [data=6|next=r4]--> [data=100|next=r5]--> [data=50|next=r1]
+
+
+Circule doubly linked list example
+==================================
+head = r1, tail = r5
+[previous=r5 | data=10 | next=r2] <--> [previous=r1 | data=40 | next=r3] <--> 
+[previous=r2 | data=6 | next=r4] <--> [previous=r3 | data=100 | next=r5] <--> 
+[previous=r4 | data=50 | next=r1]

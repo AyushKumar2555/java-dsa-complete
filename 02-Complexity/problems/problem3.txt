@@ -1,0 +1,24 @@
+for (int i = 1; i <= n; i++) 
+{
+    for (int j = 1; j <= n /i ; j++) 
+    {
+        System.out.println(i * j);
+    }
+}
+As i gets bigger, n/i gets smaller, so the inner loop runs fewer times.
+Small i -> many inner iterations. Large i -> few inner iterations.
+Overall, the total number of operations scales like n times the logarithm of n.
+
+if n = 8
+
+When n = 1, inner loop runs 8/1 times = 8
+When n = 2, inner loop runs 8/2 times = 4
+When n = 3, inner loop runs 8/3 times = 3
+When n = 4, inner loop runs 8/4 times = 2
+When n = 5, inner loop runs 8/5 times = 2
+When n = 6, inner loop runs 8/6 times = 1
+When n = 7, inner loop runs 8/7 times = 1
+When n = 8, inner loop runs 8/8 times = 1
+It means inner loop is taking O(log n)
+So total O(n) * O(log n ) = O(n log n)
+

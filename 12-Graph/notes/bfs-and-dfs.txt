@@ -1,0 +1,40 @@
+A--C
+|  |\
+B--D-E
+
+A-B
+A-C
+B-D
+C-D
+C-E
+D-E
+
+list
+A: B, C
+B: A, D
+C: A, D, E
+D: B, C, E
+E: C, D
+
+
+Step	Queue	  Visited order	  Action
+-----   -----     ------------    ------
+1	[A] 	   		  Start with A	
+2	[]	  A		  Dequeue A,Enqueue B and C
+3       [B,C]	  A
+4	[C]	  A,B		  Dequeue B,Enqueue D
+5	[C,D]	  A,B
+6	[D] 	  A,B,C		  Dequeue C,Enqueue E 
+7 	[D,E]	  A,B,C
+8	[E]	  A,B,C,D	  Dequeue D
+9	[]	  A,B,C,D,E	
+
+Step	Current Node	Visited Order		Action
+1	A		A			Start at A
+2	B		A, B			Visit B from A
+3	D		A, B, D			Visit D from B
+4	C		A, B, D, C		Visit C from D
+5	E		A, B, D, C, E		Visit E from C
+
+
+

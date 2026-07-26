@@ -1,0 +1,115 @@
+DELETE METHOD – LOGIC OVERVIEW
+===============================
+Deletion has 3 possible cases:
+
+1️. Node is a Leaf (no children)
+2️. Node has ONE child
+3️. Node has TWO children
+
+Example BST
+============
+Insert these values:
+
+50, 30, 70, 20, 40, 60, 80
+
+
+BST structure:
+
+        50
+       /  \
+     30    70
+    / \    / \
+  20  40  60  80
+       \
+       45
+
+
+1️. Case 1: Deleting a LEAF NODE
+Example: Delete 20
+20 has no children
+Action:
+Simply remove it
+Parent’s left/right = null
+
+Result:
+        50
+       /  \
+     30    70
+       \   / \
+       40 60  80
+
+2. Case 2: Deleting a node with ONE CHILD
+Example: Delete 30
+->After deleting 20, node 30 has only one child (40)
+Action:
+->Link parent of 30 directly to child (40)
+->Parent(50) → Child(40)
+
+Result:
+        50
+       /  \
+     40    70
+           / \
+         60  80
+Node 30 removed, tree still valid
+
+3. Case 3: Deleting a node with TWO CHILDREN
+Example: Delete 50
+
+Node 50 has:
+->Left child: 40
+->Right child: 70
+What to do?
+->We cannot delete directly
+->We replace it with:
+
+Inorder Successor
+What is Inorder Successor?
+Smallest value in the right subtree
+->Go right once, then left until NULL
+For node 50:
+->Right subtree : 70
+->Leftmost of 70 : 60
+
+Inorder Successor = 60
+Action Steps:
+->Copy successor value (60) to node 50
+->Delete successor node (60)
+Final Tree:
+        60
+       /  \
+     40    70
+             \
+              80
+
+
+BST property maintained
+
+DELETE METHOD – CODE FLOW EXPLAINED
+==================================
+// Step 1: Find node to delete
+while (current != null && current.data != key) 
+{
+    parent = current;
+    if (key < current.data)
+        current = current.left;
+    else
+        current = current.right;
+}
+Finds the node and its parent
+
+// Case 1 & 2: 0 or 1 child
+if (current.left == null || current.right == null) 
+{
+  Handles leaf and one-child nodes
+}
+
+// Case 3: Two children
+Node successor = current.right;
+while (successor.left != null) 
+{
+    successor = successor.left;
+}
+Finds inorder successor
+->current.data = successor.data;
+-> Replace value, then delete successor

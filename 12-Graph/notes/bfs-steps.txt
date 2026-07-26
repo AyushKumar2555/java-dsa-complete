@@ -1,0 +1,27 @@
+1)Create a queue 
+2)Create a visited set
+3)add start in both queue and visited
+4)if queue is not empty
+  a)Deque front from queue
+  b)Find all neighbors
+  c)Sort them
+  d)Add them into queue and visited if not visited
+  e)Go to step 4
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

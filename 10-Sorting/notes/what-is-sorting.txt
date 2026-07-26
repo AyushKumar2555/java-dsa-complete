@@ -1,0 +1,19 @@
+What is Sorting?
+
+Sorting is the process of arranging data in a particular order:
+
+Ascending (1 → 10)
+Descending (10 → 1)
+
+[10, 20, 40, 80, 100, 190]
+[190, 100, 80, 40, 20, 10]
+["Amit", "David", "Kuldeep", "Manoj", "Rahul"]
+
+Few Sorting algorithms are as follows:
+1. Bubble sort
+2. Selection sort
+3. Insertion sort
+4. Merge sort
+5. Quick sort
+6. Heap sort
+etc

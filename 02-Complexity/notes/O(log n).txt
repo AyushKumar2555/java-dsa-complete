@@ -1,0 +1,69 @@
+Logarithmic Time Complexity — O(log n)
+======================================
+Input size reduces by half each step.
+
+Step 1: What is binary search?
+==============================
+Binary search is an algorithm to find an element in a sorted array.
+
+Idea:
+Instead of checking each element one by one (like linear search, O(n)), binary search repeatedly halves the search space.
+
+Steps in binary search:
+->Start with the whole array.
+->Find the middle element.
+->Compare the target with the middle element:
+
+If it’s equal -> found.
+If target < middle -> search in the left half.
+If target > middle -> search in the right half.
+Repeat until found or the subarray size becomes zero.
+
+Step 2: How the array size decreases
+====================================
+
+Suppose the array has n elements.
+->Initially, you search n elements.
+->After the first comparison, you eliminate half of the array -> size becomes n/2.
+->After the second comparison -> size becomes n/4.
+After the third comparison -> size becomes n/8.
+
+Pattern:
+n -> n/2 -> n/4 -> n/8 -> ... -> 1
+
+Step 3: How many steps until array size becomes 1?
+==================================================
+Let’s say k is the number of steps needed to reduce the array size to 1:
+
+Array size after k steps = n/2^k​
+
+We stop when the array size becomes 1, so we set:
+
+n/2^k = 1
+n = 2^k
+
+Now we have a simpler equation: the total number of elements equals 2 raised to the number of steps.
+
+Take log base 2:
+->Apply 
+->log2 to both sides
+->log2​(n)=log2​(2^k)
+
+=> Use the logarithm power rule
+->One key property of logarithms is:
+->logb​(b^x)=x
+Here 
+->b=2 and x=k, so:
+->log2​(2^k)=k
+
+conclude
+log₂n = k
+⁡
+=> So it takes log₂ n steps in the worst case.
+
+
+n=2^k =>says: “2 multiplied by itself k times gives n.”
+
+log2(n) asks: “2 raised to what power gives n?”
+
+The answer is exactly k.

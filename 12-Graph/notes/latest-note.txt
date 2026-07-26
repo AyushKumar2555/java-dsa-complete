@@ -1,0 +1,56 @@
+Graph Data Structure (Graph DS):
+================================
+A graph is a data structure used to model relationships (connections) between objects.
+
+A graph consists of:
+1)Vertices (also called nodes): the individual objects or points.
+2)Edges (also called links or arcs): the connections between the vertices.
+
+Example:
+If you think of Facebook:
+Each user is a vertex.
+Friendships between users are edges connecting them.
+
+Types of Graphs
+===============
+1. Based on Edges:
+a. Undirected Graph:
+Edges have no direction (e.g., friendship is mutual).
+
+b. Directed Graph (Digraph):
+Edges have direction (e.g., Twitter follower relationships).
+
+2. Based on Weights:
+1. Weighted Graph:
+Each edge has a weight/cost (e.g., distance between cities).
+b. Unweighted Graph:
+Edges do not have weights.
+
+Common Terminology
+==================
+1. Degree: Number of edges connected to a node.
+2. Path: Sequence of edges connecting nodes.
+3. Cycle: Path that starts and ends at the same node.
+4. Adjacent Nodes: Nodes connected by an edge.
+
+Applications
+=============
+Graphs are widely used:
+1. Social networks
+2. Navigation (Google Maps)
+3. Recommendation engines
+4. Network routing
+5. Dependency resolution (e.g., build systems)
+
+How to Represent Graphs in Code
+===============================
+1. Adjacency Matrix:
+A 2D array indicating which vertices are connected.
+2. Adjacency List:
+Each vertex stores a list of neighbors.
+
+
+
+
+
+

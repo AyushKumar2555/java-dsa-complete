@@ -1,0 +1,169 @@
+Step-by-step: Creating a Balanced Binary Tree
+=============================================
+Suppose we want to insert:
+
+10, 20, 30, 40, 50
+
+If we insert normally into a Binary Search Tree (BST), it becomes skewed.
+
+Step 1: Insert 10
+10
+
+Balanced? ✅ Yes
+
+Height difference = 0
+
+Step 2: Insert 20
+10
+  \
+   20
+
+Balanced? ✅ Yes
+
+Left height = -1
+Right height = 0
+
+Difference = 1
+
+Step 3: Insert 30
+
+Normal BST becomes:
+
+10
+  \
+   20
+     \
+      30
+
+Now check balance at node 10:
+
+Left height = -1
+Right height = 1
+
+Difference = 2 ❌
+
+Tree becomes unbalanced.
+
+Step 4: Perform Rotation
+
+To balance the tree, we use rotations.
+
+This case is:
+
+Right Right (RR) Case
+
+We perform a Left Rotation on 10.
+
+Before rotation:
+
+10
+  \
+   20
+     \
+      30
+
+After rotation:
+
+    20
+   /  \
+ 10   30
+
+Balanced again ✅
+
+Step 5: Insert 40
+    20
+   /  \
+ 10   30
+         \
+          40
+
+Still balanced ✅
+
+Step 6: Insert 50
+    20
+   /  \
+ 10   30
+         \
+          40
+            \
+             50
+
+Node 30 becomes unbalanced.
+
+This is another RR case.
+
+Perform left rotation on 30.
+
+After rotation:
+
+      20
+     /  \
+   10    40
+         / \
+       30  50
+
+Balanced again ✅
+
+Types of Rotations
+
+There are 4 imbalance cases.
+
+1. Left Left (LL)
+
+Heavy on left-left side.
+
+Use:
+
+✅ Right Rotation
+
+Example:
+
+      30
+     /
+   20
+  /
+10
+
+After rotation:
+
+    20
+   /  \
+ 10   30
+2. Right Right (RR)
+
+Heavy on right-right side.
+
+Use:
+
+✅ Left Rotation
+
+3. Left Right (LR)
+
+Heavy on left-right side.
+
+Use:
+
+Left rotation on child
+Right rotation on parent
+4. Right Left (RL)
+
+Heavy on right-left side.
+
+Use:
+
+Right rotation on child
+Left rotation on parent
+Core Idea of Balanced Trees
+
+Balanced trees automatically:
+
+Insert node
+Check balance factor
+Perform required rotation
+
+This is how trees like:
+
+Data Structures AVL Tree
+Data Structures Red-Black Tree
+
+keep operations fast.

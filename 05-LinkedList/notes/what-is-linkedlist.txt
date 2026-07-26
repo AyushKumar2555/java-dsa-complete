@@ -1,0 +1,16 @@
+LinkedList
+==========
+A Linked List is a linear data structure in which elements are stored in nodes, and each node contains:
+📦 Data
+🔗 Pointer (Reference|address) to the next node
+
+Key Characteristics
+=====================
+1. It is a linear data structure
+2. Memory location of linked list is non-contiguous unlike array
+3. Initially it is empty and grows when element is added
+4. It can grow as well as shrink
+5. It keeps element in nodes and nodes are connected with each other
+6. Memory allocation of linkedlist is dynamic
+7. Accessing element from linkedlist is slower than array
+8. Inserting and deleteting element from linkedlist is faster than array

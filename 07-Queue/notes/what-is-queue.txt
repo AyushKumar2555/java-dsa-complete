@@ -1,0 +1,27 @@
+Queue
+=====
+A queue in Data Structures & Algorithms (DSA) is a linear data structure that follows the FIFO principle (First In, First Out) — the first element inserted is the first one removed.
+
+Concept
+=======
+Think of a queue like a line at a ticket counter:
+. People join from the rear (end)
+. People leave from the front (start)
+So in queue:
+. Element is added to rear end
+. Element is removed from front end
+
+Basic Operations
+================
+Enqueue : Add element at the rear
+Dequeue : Remove element from the front
+Peek / Front : View the front element
+isEmpty : Check if queue is empty
+isFull (for array implementation) : Check if queue is full
+
+Types of Queue
+==============
+1. Simple Queue
+2. Circular Queue
+3. Priority Queue
+4. Deque (Double-ended queue)

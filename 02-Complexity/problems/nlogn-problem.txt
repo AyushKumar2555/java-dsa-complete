@@ -1,0 +1,14 @@
+for(in i=0;i<n;i++)
+{
+  for(int j=0;j>n;j=j*2)
+  {
+	print(i+" "+j)
+  } 
+}
+
+
+
+Outer loop n times
+Inner loop logn times
+Total = n * logn -> O(nlogn)
+

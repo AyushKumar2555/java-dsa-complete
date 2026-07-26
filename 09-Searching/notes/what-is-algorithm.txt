@@ -1,0 +1,38 @@
+Algorithm: Step by step method to solve a problem efficiently
+Or it is a finite set of instructions to perform a task(solve a program)
+
+Example problems:
+-> Searching an element
+-> Sorting numbers or strings
+-> Finding shortest path
+etc
+
+Common algorithms in DSA
+1. Searching
+  a. Linear search
+  b. Binary search
+2. Sorting
+  a. Bubble sort
+  b. Selection sort
+  c. Insertion sort
+  d. Merge sort
+  e. Quick sort
+  f. Heap sort
+3. Recursion
+4. Dynamic programming
+5. Backtracking
+6. Divide and conquir approach
+7. Greedy approach
+8. Graph algorithm(DFS,BFS)
+
+Every algorithm is judged by efficiency:
+1. Time complexity
+2. Space complexity
+
+
+
+
+
+
+
+ 

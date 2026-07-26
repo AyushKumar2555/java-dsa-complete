@@ -1,0 +1,25 @@
+What is array?
+==============
+It is collection of similar type of element at contiguous memory location
+Think of it like a row of numbered boxes 📦 — each box holds one value, and you can access a value by its position (index).
+  0      1     2      3      4	
+[Rohan][Amit][Alok][Ramesh][Hemant]
+
+Key characteristics:
+1. It is a linear data structure
+2. It has fix size
+3. Size can't be changed
+4. Memory allocation is contiguous
+5. Arrays allow direct access to any element using its index
+6. Size must be defined at initialization
+7. Cannot grow or shrink dynamically
+8. All elements in an array must be of the same data type
+9. You can easily iterate(accessing element one by one) through arrays using loops
+10. Base for Other Data Structures
+ Arrays are used to implement:
+ -> Stacks
+ -> Queues
+ -> Heaps
+ ->Hash Tables
+
+

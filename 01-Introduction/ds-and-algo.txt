@@ -1,0 +1,42 @@
+What is a Data Structure?
+=========================
+A way of organizing data in memory.
+
+Examples:
+1. Array
+2. Linked List
+3. Stack
+4. Queue
+5. Tree
+6. Graph
+
+What is an Algorithm?
+======================
+A step-by-step procedure to solve a problem.
+
+Example Problem:
+Find largest number in array.
+
+Java Code:
+public class MaxExample 
+{
+    public static int findMax(int[] arr) 
+    {
+        int max = arr[0];
+
+        for(int i = 1; i < arr.length; i++) 
+        {
+            if(arr[i] > max)
+            {
+                max = arr[i];
+            }
+        }
+
+        return max;
+    }
+    public static void main(String[] args) 
+    {
+        int[] arr = {5, 2, 9, 1};
+        System.out.println(findMax(arr));
+    }
+}

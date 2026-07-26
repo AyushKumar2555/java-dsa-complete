@@ -1,0 +1,33 @@
+Searching algorithm
+===================
+It is used to find a spacific element in a data structure(line an array, linkedlist, etc)
+Few important searching algorithm are as follows
+
+1. Linear search: Check each element of collection(array, list, etc) one by one until you find the target
+
+  Steps:
+  1. Start from the first element
+  2. Compare each element with the target
+  3. If match found -> return index
+  4. If end earched -> return -1
+ 
+
+
+2. Binary search: Divide the array into halves repeatedly.
+Note: Works only with sorted arrays
+
+Steps:
+It is a fast searching algorthm that works by dividing the array into havles
+The array must be sorted
+ 1. Find middle element
+ 2. Match middle with key
+ 3. If matched -> return index of middle element
+ 4. If key is smaller than middle element -> search left half  
+ 5. If key is larger than middle element -> search right half
+ 6. Repeat until found or range ends
+
+
+
+
+
+

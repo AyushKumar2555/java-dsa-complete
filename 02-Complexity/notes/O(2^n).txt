@@ -1,0 +1,48 @@
+Exponential Time Complexity — O(2ⁿ)
+====================================
+O(2ⁿ) is exponential time complexity.
+This means the algorithm’s running time doubles every time the input size increases by 1.
+Usually appears in recursive algorithms that branch into two at every step
+
+Where O(2ⁿ) comes from
+Consider a recursive algorithm like Fibonacci numbers (naive recursion):
+int fib(n)
+{
+    if(n <= 1)
+        return n;
+    return fib(n-1) + fib(n-2);
+}
+
+For fib(n), each call generates two more calls: fib(n-1) and fib(n-2).
+So the recursion tree grows exponentially.
+
+Counting the calls
+==================
+Level 0 -> 1 call -> fib(n)
+
+Level 1 -> 2 calls -> fib(n-1), fib(n-2)
+
+Level 2 -> 4 calls -> each previous call splits into 2
+
+Level k -> 2ᵏ calls
+Total number of calls = 2ⁿ -> O(2ⁿ)
+
+Example
+==========
+Compute fib(4) recursively:
+
+fib(4)
+├─ fib(3)
+│  ├─ fib(2)
+│  │  ├─ fib(1)
+│  │  └─ fib(0)
+│  └─ fib(1)
+└─ fib(2)
+   ├─ fib(1)
+   └─ fib(0)
+
+Total calls = 9
+
+For n = 5 -> 15 calls, n = 6 -> 25 calls (roughly doubles each time)
+
+So as n increases, calls = 2ⁿ

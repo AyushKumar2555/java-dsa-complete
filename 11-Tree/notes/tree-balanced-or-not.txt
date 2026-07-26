@@ -1,0 +1,20 @@
+How to Check Whether a Binary Tree Is Balanced or Not
+What is a Balanced Binary Tree?
+->A binary tree is balanced if:
+->For every node,
+| height(left subtree) − height(right subtree) | <= 1
+This is the AVL tree balance condition.
+
+	10
+       /  \
+      5    15
+     / \
+    3   7
+Height difference at every node <= 1
+
+	10
+       /
+      5
+     /
+    3
+Height difference at root = 2 

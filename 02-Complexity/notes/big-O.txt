@@ -1,0 +1,48 @@
+Why the Letter O in Big-O? 
+==========================
+-Historical reason
+The “O” comes from “Order of” in mathematics.
+Big-O means:
+“Order of growth of a function”
+So when we say:
+O(n²)
+We mean:
+The running time grows on the order of n²
+
+Big-O is part of a family of notations:
+
+Notation	Letter Meaning	What it Describes
+Big-O (O):	Order	Worst case (upper bound)
+Big-Ω (Omega):	Last letter of Greek alphabet	Best case (lower bound)
+Big-Θ (Theta):	Greek letter	Exact / average bound
+
+Linear Search Example
+=====================
+int search(int[] arr, int key) 
+{
+    for (int i = 0; i < arr.length; i++) 
+    {
+        if (arr[i] == key)
+            return i;
+    }
+    return -1;
+}
+
+Case		Notation	Why
+Best case	Ω(1)		Found at first index
+Worst case	O(n)		Found at last index
+Average case	Θ(n)		On average checks n/2 elements
+
+=> Big-O tells us the maximum cost, which is what we care about most
+
+Real-Life Analogy 
+Travel Time
+Ω -> “Best day, no traffic”
+
+Θ -> “Average traffic”
+
+O -> “Worst traffic on a rainy day”
+
+When planning a trip, you plan for worst case.
+
+=> That’s Big-O thinking.

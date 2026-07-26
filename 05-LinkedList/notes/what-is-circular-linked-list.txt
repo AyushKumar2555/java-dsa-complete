@@ -1,0 +1,20 @@
+A Circular Linked List (CLL) is a type of linked list where the last node points back to the first node, forming a circle. Unlike a normal linked list, it does not contain null at the end.
+
+Uses of Circular Linked List
+Circular linked lists are useful in situations where data needs to be cycled repeatedly.
+
+Common Applications:
+-> CPU Scheduling (Round Robin Algorithm)
+Each process gets CPU time in rotation.
+
+-> Multiplayer Games / Turn-based Systems
+Turns move circularly among players.
+
+-> Music Playlist Looping
+After the last song, it automatically returns to the first.
+
+-> Traffic Light Systems
+Signals change in a fixed circular order.
+
+-> Buffer Management
+Used in streaming or real-time systems.

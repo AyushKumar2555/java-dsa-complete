@@ -1,0 +1,52 @@
+Bubble sort
+==========
+👉 Repeatedly swaps adjacent elements if they are in wrong order.	
+
+Algorithm Steps
+1. Compare adjacent elements
+2. Swap if they are in wrong order
+3. Repeat for all elements
+
+arr = [67, 10, 38, 18, 11, 6, 12]
+67, 10, 38, 18, 11, 6, 12
+Here 67 is greater than 10 then swap both
+10, 67, 38, 18, 11, 6, 12
+Here 67 is greater than 38 then swap both
+10, 38, 67, 18, 11, 6, 12
+Here 67 is greater than 18 then swap both
+10, 38, 18, 67, 11, 6, 12
+Here 67 is greater than 11 then swap both
+10, 38, 18, 11, 67, 6, 12
+Here 67 is greater than 6 then swap both
+10, 38, 18, 11, 6, 67, 12
+Here 67 is greater than 12 then swap both
+10, 38, 18, 11, 6, 12, 67
+Now round1/pass1 completed and 67 is placed at correct position
+Now start round2/pass2 for rest of the elements
+
+arr = [5, 6, 9, 10, 12]
+int n = arr.length - 1;
+int p = 1;
+while(p < n)
+{
+  for(int i = 0; i < n - p; i++)
+  {
+    if(arr[i] > arr[i +	1])
+    {
+	int temp = arr[i];
+	arr[i] = arr[i + 1];
+	arr[i + 1] = temp;
+    }
+  }
+  p++;
+} 
+
+
+
+
+
+
+
+
+
+

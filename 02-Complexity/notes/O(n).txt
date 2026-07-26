@@ -1,0 +1,31 @@
+Linear time complexity(O(1))
+============================
+Time taken increases linearly with input size n.
+
+for (int i = 0; i < n; i++) 
+{
+    print(i);
+}
+Step 1: Identify the operations
+int i = 0; -> Initialization (runs once) -> 1 time(o(1)
+
+i < n -> Loop condition (checked every iteration) -> n + 1 times(O(n))
+i++ -> Increment (runs every iteration) -> n times)O(n)
+
+print(i); -> Body of the loop (runs every iteration) -> n timesO(n)
+
+Step 2: Count how many times each part runs
+Initialization: Runs 1 time -> O(1)
+
+Condition check (i < n): Runs n + 1 times (once for each iteration, plus one final check when i == n) -> O(n)
+
+Increment (i++): Runs n times -> O(n)
+
+Loop body (print(i)): Runs n times -> O(n)
+
+Step 3: Add them up
+Total steps = 1 + n + n + n = 3n + 1
+
+In Big O notation, we drop constants and lower-order terms:
+O(3n+1)=O(n)
+=> So the time complexity is linear in n.

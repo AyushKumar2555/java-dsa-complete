@@ -1,0 +1,44 @@
+Expression Evaluation
+=====================
+Stacks are used to evaluate expressions like postfix (A B +), prefix (+ A B), etc.
+
+Postfix Expression Evaluation
+
+Postfix: 5 6 2 + * 12 4 / -
+
+Step	Token	Stack
+----    ------  -----
+1	5	[5]
+2	6	[5, 6]
+3	2	[5, 6, 2]
+4	+	[5, 8]
+5	*	[40]
+6	12	[40,12]
+7	4	[40,12,4]
+8	/	[40,3]
+9	-	[37]
+
+=>Final Answer = 37
+
+Expression Conversion (Infix -> Postfix)
+=======================================
+Infix: A * B + C / D
+Postfix: A B * C D / +
+
+We use stack to store operators based on precedence until correct order is determined.
+
+Step	Symbol	Action					Stack	Postfix
+----    ------  ------					-----   -------
+1	A	Operand -> send to postfix			A
+2	*	Stack empty -> push *			*	A
+3	B	Operand -> postfix			*	A B
+4	+	+ has lower precedence than * -> 
+		pop * first -> then push +		+	A B *
+5	C	Operand -> postfix			+	A B * C
+6	/	/ has higher precedence than + ->
+		 push /					 + /	A B * C
+7	D	Operand -> postfix			+ /	A B * C D
+8	End	Pop all operators				A B * C D / +
+
+
+

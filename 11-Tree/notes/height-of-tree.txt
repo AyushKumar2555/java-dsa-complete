@@ -1,0 +1,17 @@
+Height of a tree =
+Number of edges on the longest path from the root to a leaf
+
+  50
+       /  \
+     30    70
+    / \    / \
+  20  40  60  80
+
+Height (by edges)
+Copy code
+50 -> 30 -> 20  = 2 edges
+Height = 2
+
+Height (by nodes)
+50 -> 30 -> 20 = 3 nodes
+ Height = 3

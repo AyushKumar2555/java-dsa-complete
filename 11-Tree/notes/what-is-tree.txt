@@ -1,0 +1,23 @@
+A tree is a fundamental non-linear data structure used to represent hierarchical relationships—like a family tree, file system, or organization chart.
+
+A tree is made up of nodes connected by edges:
+
+Root → Topmost node (starting point)
+Parent → Node that has children
+Child → Node connected below another node
+Leaf → Node with no children
+Edge → Connection between nodes
+Subtree → A tree formed from a node and its descendants
+
+🌿 Key Properties
+. A tree has one root node
+. Every node (except root) has exactly one parent
+. There are no cycles (unlike graphs)
+. If a tree has N nodes, it has N−1 edges
+
+Applications of Trees
+. File systems (folders & files)
+. Databases (indexing with B-trees)
+. Compilers (syntax trees)
+. AI (decision trees)
+. Networking (routing trees)

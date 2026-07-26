@@ -1,0 +1,79 @@
+A--B--C
+|  |\
+D--E-F
+
+A -> B, D
+B -> A, C, E, F
+C -> B
+D -> A, E
+E -> D, B, F
+F -> B, E
+
+DFS Traversal (Starting from A)
+===============================
+Recusrsive
+Step	Current Node	Visited Set	Output
+1	A		{A}		A		
+2	B		{A,B}		A B
+3	C		{A,B,C}		A B C
+4	Backtrack to B	{A,B,C}	
+5	E		{A,B,C,E}	A B C E
+6	D		{A,B,C,E,D}	A B C E D
+7	Backtrack to E	{A,B,C,E,D}	
+8	F		{A,B,C,E,D,F}	A B C E D F
+
+Using Stack
+============
+Stack   : [A]
+Visited : {}
+Output  :
+
+Step 2 (Pop A)
+Visit A
+Push D, B (reverse of B, D)
+
+Stack   : [D, B]
+Visited : {A}
+Output  : A
+
+Step 3 (Pop B)
+Visit B
+Push F, E, C (reverse of A, C, E, F)
+Stack   : [D, F, E, C]
+Visited : {A, B}
+Output  : A B
+
+Step 4 (Pop C)
+Visit C
+B already visited
+Stack   : [D, F, E]
+Visited : {A, B, C}
+Output  : A B C
+
+Step 5 (Pop E)
+Visit E
+Stack   : [D, F]
+Visited : {A, B, C, E}
+Output  : A B C E
+
+Step 6 (Pop D)
+Visit D
+A, E already visited
+Stack   : [D, F]
+Visited : {A, B, C, E, D}
+Output  : A B C E D
+
+Step 7 (Pop F)
+Visit F
+B, E already visited
+Stack   : [D]
+Visited : {A, B, C, E, D, F}
+Output  : A B C E D F
+
+Step 8 (Pop D – already visited)
+Stack   : []
+Visited : {A, B, C, E, D, F}
+Output  : A B C E D F
+
+=> Final DFS (Stack) Output
+A B C E D F

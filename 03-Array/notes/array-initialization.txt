@@ -1,0 +1,12 @@
+Initialization of array in java
+===============================
+datatype[] array_name = new datatype[size];
+or
+datatype[] array_name = new datatype[]{value1,value2,...valuen};
+
+int[] arr = new int[6];
+or
+int[] arr = new int[]{10, 20, 30, 40, 50};
+
+Note: Every has in java has length field. This field contains size of array
+

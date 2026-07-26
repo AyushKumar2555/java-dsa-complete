@@ -1,0 +1,19 @@
+for(int i=0;i<n;i++)
+{
+  for(int j=0;j<i;j++)
+  {
+	for(int k=0;k<j;k++)
+   	{
+	  //code
+	}
+  }
+}
+
+Outer loop → n
+Middle loop → up to n
+Inner loop → up to n
+
+So roughly:
+n×n×n=n^3
+
+

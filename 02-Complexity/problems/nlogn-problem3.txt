@@ -1,0 +1,15 @@
+for(in i=1;i<n;i++)
+{
+  int j = n;
+  while(j>0)
+  {
+	j=j/2
+  }
+}
+
+
+
+Outer loop n times
+Inner loop logn times
+Total = n*logn -> O(nlogn)
+

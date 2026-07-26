@@ -1,0 +1,21 @@
+Quadratic Time Complexity — O(n²)
+=================================
+Time grows proportional to square of input size.
+
+Bubble sort algorithm
+Suppose the array has n elements.
+
+->First pass: compare adjacent elements -> n-1 comparisons
+->Second pass: last element is already sorted -> n-2 comparisons
+->Third pass: n-3 comparisons
+…
+->Last pass: 1 comparison
+So total comparisons:
+(n - 1) + (n - 2) + (n - 3) + ...+ 1
+Sum of first n natual number is
+1 + 2 + 3 + .... + (n - 1)
+Formula is
+ n * (n + 1) / 2
+= n^2/2 + n/2
+Drop constants, calculation and lower-order terms -> Big O notation:
+O(n^2)
